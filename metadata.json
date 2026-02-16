@@ -1,0 +1,9 @@
+{
+  "name": "ArrendaSó - Angola Rentals",
+  "description": "A high-end Angolan real estate rental application with integrated real-time transport tracking for property accessibility and AI property assistant.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone",
+    "camera"
+  ]
+}
